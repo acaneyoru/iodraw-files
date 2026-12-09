@@ -61,7 +61,7 @@
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-15" value="moe" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="277" y="315" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-16" value="根据占比调整pet和CT的权重" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-16" value="效果更好：进一步加大权重差距" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="426" y="242" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n5j3whRT2MV1OUQQ1Nt_-17" target="n5j3whRT2MV1OUQQ1Nt_-15">
@@ -77,6 +77,9 @@
         </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-18" value="PET（根据占比调整之后的PET权重）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="97" y="448" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-21" value="效果更好：进一步加大权重差距" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="436" y="252" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
