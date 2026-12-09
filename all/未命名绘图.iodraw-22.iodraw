@@ -23,6 +23,11 @@
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-3" value="PET（0.5）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="97" y="85" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n5j3whRT2MV1OUQQ1Nt_-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425.40000915527344" y="78" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-6" value="预测" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="277" y="48" width="120" height="60" as="geometry" />
         </mxCell>
