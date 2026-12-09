@@ -59,7 +59,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-15" value="预测" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="274" y="222" width="120" height="60" as="geometry" />
+          <mxGeometry x="277" y="378" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-16" value="根据占比调整pet和CT的权重" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="423" y="222" width="120" height="60" as="geometry" />
