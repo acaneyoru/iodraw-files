@@ -7,11 +7,24 @@
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-1" value="第一轮" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="28" y="65" width="54" height="26" as="geometry" />
         </mxCell>
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n5j3whRT2MV1OUQQ1Nt_-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="264.86668395996094" y="68.80001068115234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-2" value="CT（0.5）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="97" y="5" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n5j3whRT2MV1OUQQ1Nt_-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="272.33335876464844" y="102.93334197998047" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="n5j3whRT2MV1OUQQ1Nt_-3" value="PET（0.5）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="97" y="85" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-6" value="PET（0.5）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="116" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
