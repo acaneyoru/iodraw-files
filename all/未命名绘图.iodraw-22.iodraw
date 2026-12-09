@@ -4,8 +4,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-1" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="35" y="65" width="40" height="26" as="geometry" />
+        <mxCell id="n5j3whRT2MV1OUQQ1Nt_-1" value="第一轮" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="28" y="65" width="54" height="26" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
