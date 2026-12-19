@@ -11,7 +11,10 @@
           <mxGeometry x="307.9966473388672" y="185.99999237060547" width="76" height="57" as="geometry" />
         </mxCell>
         <mxCell id="yakhzi6KWLliWtyAv_Xo-4" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" vertex="1" parent="1">
-          <mxGeometry x="296" y="268" width="120" height="80" as="geometry" />
+          <mxGeometry x="289" y="382" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yakhzi6KWLliWtyAv_Xo-5" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,iVBORw0KGgoAAAANSUhEUgAAAEYAAAAuCAYAAACViW+zAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAALYSURBVGhD7ZphrqsgEIWPXY7jci5sp3Y5D7occDvzfoBKlcHaW5vbli8haSTKeBgPA2nDzIzKitPyQiVQhRGowghUYQSqMALHC2M1mqYRW9dpWL+86Wg87EWj65axdNAXCw8A/AKcUQyAAcXm5nrPBDAAVmnHgTijwpikuHduvMpGhThAPTtmfokwPAoTB01xPYW+VyhTiINdmCTqQ8/xnxIAPwwAAFI/oEUftW34MQwhhY/CX9BpC4DQ/zuv4gD9QBHQtrEnCnQoY5rmkmLKmNwsPpExhjEjtjjF+QIAWL02x91N2+SJAOAREoZA6WCRwYc8yWXTXViNTkfDlPAXXCwAKJzPd44ya+S4p2hAv2irrIjfbjYjBFPeR4xbmfXzI4/42CzM+AIAA8S9SYdJRSO+zcbE0Vd9ycunQTnHpo+rQ+6e3RhWkvhJ7Dt0SYSZZi8TaCpabvDCzM+iLRoRq16e5d1ImTnFnnmvApMwY7plzWl6cSEdpaCm2bo/KFHIPS2NsTBpJablOphg3pzG5RYAKOegkbWBDgje2mJcBbdQhhEnbF9zfRibejijlo8FiCBHnmGp1JqSv2xQKqieSsFjHozhjgJvnHXsmnlsFHbPw+PSaVhl4FymcNvEQjcNVlXGUqkVW8Yr8thqsBujmApL9ZRNgscET1v3bQoz1QCSMQtMm7Wd9x1BWsfMkTg2Sq66N4VJV4m7Zz5dxf6KOEYxLQtYIialFjVbYEOYXxjvm1M2X3+dD5FI4We/s70tZWEGP2/O2vYBx39fisKkhZ1SmaLpgykI43Gdv6PskcEnUxDm8cLuE5CF8QOmD0kpfNeHVBDGX+dTsdLG8VMRhRmPHIHkgPiLEISxsMtN1ZeREcbDao1Ul2EoHjV/JreF8LgTzbX1DvSTaZjrP6pyZD6lCqowMlUYgSqMQBVG4PT6fzO9B6f5xKWSUusYgeoxAlUYgSqMwH/hVc0qLaTXzQAAAABJRU5ErkJggg==;" vertex="1" parent="1">
+          <mxGeometry x="448.2666473388672" y="335.99999237060547" width="70" height="46" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
