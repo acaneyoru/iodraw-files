@@ -7,6 +7,12 @@
         <mxCell id="yakhzi6KWLliWtyAv_Xo-1" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" vertex="1" parent="1">
           <mxGeometry x="286" y="258" width="120" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="yakhzi6KWLliWtyAv_Xo-3" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,iVBORw0KGgoAAAANSUhEUgAAAEwAAAA5CAYAAACceM1ZAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAMiSURBVHhe7ZprkqsgEEY/sxzb5Uy7nSHLuTDLAbfT94dvRLTzuncSThVVUzJq5wBNa1KJiKBwmkt8oJCnCFNShCkpwpQUYUqKMCVFmJIiTEkRpqQIU1KEKfmHwgLctUXTVKiquTVNg/bqEOJ/fySuXd0zbk3Twu0FIP8Ab1kIEBCL8X48KpYhAARkZDz6LLzl/l5gsavjpo8NEF52DLxe2BhoSorvgyWz6Xk8mTi8ob4vYey1SzJc0bQOAMH8+QbF/fQFJqCuNz0PJ3QdAID4axMH1XX/R9dtU4OIF2tYCCTPHthxyb1kBh0wxpKYRPMMW84+b4RAgnG9Ehuxi88x5ZN72jKaYbnFOeOhWBZiu1liW7wYgmBnkiQH1lsxTAIQr0QNvcMF72trX/t54XEMcR9JGwcvkb+m3LYzsNicIMvZgH4UVkaXMuMRWux0q775nKf6EhERK7wnY2SUshrRMTXFsa9J75KT5cSJS5mpoFIjNJ2TuN4zyM2gXLohEjb52ZkUNi6fZHKehOwsr1SwKYkn2P1gmraJMZ+/jkiWFV0IABjf3/GGO2/HAEA0bL8JUts1iLB/xha2gmFQdc2b/t5k4C1HV+0QAgDUuKl6iQ3myeWvDJki8fEc5LA7Y0nOsH3G0cHtI5TEoa0qtC4+riXg2rRwbOF9ojA+KFhPERvMcpTwdxlGfSeH9bkq3afisA67f7dWCZtqqb0NIcOyDpvP9GI5UVU/iemh/4b4R1TClrvWLSPkLQvFBTGREHNU6z2B5e5+hzSFsBsT/ptxPumHn/mlGjG+bsqYv5/zwrowv+qo69t2mDfgtLBlwcocF4Ofw0lhAT/zekSmwH97Tgp7VsH6+zgnLHSYFiQzPndBnhQWfuavvXIP3J/AKWH924ueV3xB8T9zQpiDu/uh+H04EBbg2hZLX123+eLps4hL/5nxDUOqPeDNwi+lEim/09dwsCQLMUWYkiJMyeXD9zw1l+yPxwobLhQc2qZC016LuCwBrm1w8eJhDQPOzQ/YhQQdnANKHaak7JJKijAlRZiSIkxJEaakCFNShCkpwpT8BSmM06v1kDMqAAAAAElFTkSuQmCC;" vertex="1" parent="1">
+          <mxGeometry x="307.9966473388672" y="185.99999237060547" width="76" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="yakhzi6KWLliWtyAv_Xo-4" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" vertex="1" parent="1">
+          <mxGeometry x="296" y="268" width="120" height="80" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
